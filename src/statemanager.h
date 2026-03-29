@@ -6,6 +6,7 @@
 */
 
 #include "snes9x.h"
+#include <cstdint>
 
 class StateManager {
 private:
